@@ -1,0 +1,1 @@
+[Deploy with capistrano 3](https://github.com/tablexi/restforce-db/wiki/Deploy-with-capistrano-3)
